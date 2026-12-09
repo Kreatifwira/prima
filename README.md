@@ -12,7 +12,7 @@ Premium, mobile-first landing page for a swimming-pool contractor and maintenanc
 2. Connect GitHub account `Kreatifwira` and select `prima`.
 3. Use production branch `main`.
 4. Leave the build command empty.
-5. Set the build output directory to `/` (repository root; if the UI rejects this, use `.`).
+5. Set the build output directory to `.` (repository root).
 6. Deploy. Cloudflare will publish subsequent commits automatically.
 
 Cloudflare's Git integration creates preview deployments for branches and pull requests. The Cloudflare Pages project itself has not been created or connected from this repository yet.
